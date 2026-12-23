@@ -95,7 +95,8 @@ export const germanIndexMonthly: Record<string, number> = {
   "07/2026": 125.6,
   "08/2026": 125.8,
   "09/2026": 126.6,
-  "10/2026": 126.4,
+  "10/2026": 126.5,
+  "11/2026": 125.9,
 };
 
 export default germanIndexMonthly;
